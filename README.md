@@ -1,5 +1,3 @@
----
-
 # ☕ Core Java – Fundamentals & JVM Deep Dive
 
 > A structured revision guide for Core Java fundamentals and JVM internals.
