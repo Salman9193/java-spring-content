@@ -23,7 +23,7 @@
 
 ---
 
-# Introduction to Java
+# 1. Introduction to Java
 
 Java is a:
 
@@ -38,7 +38,7 @@ Java follows:
 
 ---
 
-# Platform Independence
+# 2. Platform Independence
 
 ## 🔹 How Java Achieves Platform Independence
 
@@ -65,7 +65,7 @@ Java follows:
 
 ---
 
-# JVM vs JRE vs JDK
+# 3. JVM vs JRE vs JDK
 
 ## 🔹 JVM (Java Virtual Machine)
 
@@ -111,7 +111,7 @@ Used to **develop** Java applications.
 
 ---
 
-# JVM Architecture
+# 4. JVM Architecture
 
 ```
                 +-----------------------+
@@ -134,7 +134,7 @@ Used to **develop** Java applications.
 
 ---
 
-# ClassLoader Subsystem
+# 5. ClassLoader Subsystem
 
 Responsible for loading `.class` files into memory.
 
@@ -485,7 +485,7 @@ Common JVM Flags:
 
 ---
 
-# 🔟 Interview Questions
+# 10 Interview Questions
 
 ### Q1: Difference between JDK, JRE, JVM?
 
