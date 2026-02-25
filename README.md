@@ -142,6 +142,7 @@ Responsible for loading `.class` files into memory.
 
 Reference : 
 - https://www.youtube.com/watch?v=J_vAwYpRbhs
+- https://www.youtube.com/watch?v=o_MouGNA1AE
 - https://www.youtube.com/watch?v=UwB0OSmkOtQ
 - 
 - 

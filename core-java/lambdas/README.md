@@ -1,0 +1,2 @@
+anonymous class
+anonymous function
